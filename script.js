@@ -768,6 +768,35 @@
             actions: [
                 { label: 'Live website', href: 'https://netcrft.vercel.app/', external: true }
             ]
+        },
+        weara: {
+            number: '04',
+            category: 'E-commerce Web Application',
+            title: 'WÉARA Apparel E-commerce',
+            gallery: [
+                'images/weara_home.png',
+                'images/weara_catalog.png',
+                'images/weara_product.png'
+            ],
+            galleryFit: 'contain',
+            galleryTheme: 'paper',
+            galleryAlt: [
+                'Beranda WÉARA dengan hero koleksi apparel dan navigasi toko',
+                'Katalog WÉARA dengan pencarian, filter kategori, dan pengurutan produk',
+                'Detail produk WÉARA dengan pilihan ukuran, warna, jumlah, dan tombol keranjang'
+            ],
+            details: [
+                { title: 'Project overview', text: 'Aplikasi e-commerce apparel mandiri yang menggabungkan storefront pelanggan dan panel admin dalam satu project PHP.' },
+                { title: 'Problem', text: 'Alur belanja membutuhkan katalog yang mudah dijelajahi, keranjang berbasis sesi, checkout tervalidasi, serta pengelolaan produk dan pesanan yang terpusat.' },
+                { title: 'Solution', text: 'Storefront responsif dibangun dengan PHP, JavaScript, dan CSS, sementara data persisten dikelola melalui file JSON dengan validasi, file locking, dan backup.' },
+                { title: 'Technology', items: ['PHP', 'JavaScript', 'CSS', 'JSON Storage', 'PHP Session', 'Apache'] },
+                { title: 'Features', items: ['Product catalog and filters', 'Product details', 'Shopping cart', 'Validated checkout', 'Order tracking', 'Product CRUD', 'Order status management', 'Newsletter management'] },
+                { title: 'Implementation focus', items: ['Responsive storefront', 'Server-side validation', 'Session-based cart', 'JSON persistence', 'Admin workflow', 'Secure file access'] },
+                { title: 'Challenges', text: 'Menjaga konsistensi data dan keamanan alur transaksi tanpa database membutuhkan validasi ketat, file locking, penulisan atomik, serta perlindungan direktori aplikasi.' },
+                { title: 'Result', text: 'Project lokal dapat mendemonstrasikan alur retail end-to-end, mulai dari eksplorasi produk hingga pengelolaan katalog dan pesanan oleh admin.' }
+            ],
+            actions: [],
+            note: 'Project berjalan secara lokal. Demo publik dan source repository belum dicantumkan.'
         }
     };
 
