@@ -40,12 +40,17 @@ Kemampuan dikelompokkan menjadi Backend, Database, Frontend, Tools, dan Server. 
 
 ### Featured projects
 
-Empat proyek utama memperoleh ruang khusus:
+Delapan proyek utama memperoleh ruang khusus:
 
 1. BrainBox Learning — sistem akademik berbasis PHP, MySQL, JavaScript, REST API, Linux, dan Apache.
 2. Laravel Helpdesk System — aplikasi pengelolaan tiket, status, pengguna, role, dan dashboard admin. Live project tersedia, sedangkan source code ditandai tidak publik.
 3. NetCrft Digital Agency — website agency responsif berbasis HTML, CSS, dan JavaScript.
 4. WÉARA Apparel E-commerce — storefront PHP mandiri dengan katalog, cart, checkout, order tracking, dan dashboard admin.
+
+5. Arena Ceria: demo reservasi lapangan Vue 3 dengan jadwal, panel admin, dan visualisasi 3D interaktif.
+6. Pamulang Digital: prototipe portal informasi dan layanan publik berbasis Vue 3, TypeScript, Tailwind CSS, dan Leaflet.
+7. Perpustakaan UNPAM: aplikasi studi kasus CRUD buku, anggota, dan transaksi PHP/MySQL, dengan demo antarmuka di Vercel.
+8. NutriScan AI: aplikasi pencatatan nutrisi berbasis Vue 3 dan Supabase. Deployment memerlukan login Vercel; ikon aplikasi berasal dari repository.
 
 Setiap proyek menampilkan kontribusi atau fokus teknis yang relevan. Tautan live hanya ditampilkan jika memang tersedia. Tombol case study membuka dialog berisi detail proyek dan media terkait.
 
@@ -60,7 +65,7 @@ Setiap proyek menampilkan kontribusi atau fokus teknis yang relevan. Tautan live
 
 ### GitHub
 
-- Tautan langsung ke profil `@AgusHidayahtulloh333`.
+- Tautan langsung ke profil `@chogusss`.
 - Repository publik dimuat dari GitHub ketika API tersedia.
 - Grafik kontribusi dimuat dari layanan visualisasi publik.
 - Loading state dan fallback mempertahankan akses ke profil jika request eksternal gagal atau dibatasi.

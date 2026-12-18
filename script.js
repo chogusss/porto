@@ -766,8 +766,86 @@
                 { title: 'Result', text: 'Website dapat diakses secara publik sebagai presentasi layanan NetCrft.' }
             ],
             actions: [
-                { label: 'Live website', href: 'https://netcrft.vercel.app/', external: true }
+                { label: 'Live website', href: 'https://netcrft.vercel.app/', external: true },
+                { label: 'GitHub repository', href: 'https://github.com/chogusss/netcrft', external: true }
             ]
+        },
+        arena: {
+            number: '05',
+            category: 'Sports Reservation Web App',
+            title: 'Arena Ceria',
+            gallery: ['images/booking-lapangan-preview.jpg'],
+            galleryAlt: ['Halaman booking pelanggan dengan jadwal dan visualisasi lapangan 3D'],
+            details: [
+                { title: 'Project overview', text: 'Demo aplikasi reservasi lapangan futsal dan badminton dengan halaman pelanggan dan panel pengelola.' },
+                { title: 'Technology', items: ['Vue 3', 'Vite', 'JavaScript', 'Canvas API', 'localStorage'] },
+                { title: 'Features', items: ['Interactive 360-degree court preview', 'Schedule and availability', 'Multi-slot booking', 'Admin reservation list', 'Dynamic venue settings', 'Payment simulation'] },
+                { title: 'Implementation focus', text: 'Identitas tempat dan pengaturan terpusat memperbarui tampilan pelanggan dan pengelola secara reaktif, termasuk visualisasi lapangan.' },
+                { title: 'Deployment', text: 'Demo tersedia di Vercel; data tersimpan pada browser dan belum terhubung dengan pembayaran nyata.' }
+            ],
+            actions: [
+                { label: 'Live demo', href: 'https://booking-lapangan-phi.vercel.app/', external: true },
+                { label: 'GitHub repository', href: 'https://github.com/chogusss/booking-lapangan', external: true }
+            ],
+            note: 'Prototype demo. Tidak untuk menerima reservasi atau pembayaran riil.'
+        },
+        pamulang: {
+            number: '06',
+            category: 'Public Service Portal',
+            title: 'Pamulang Digital',
+            gallery: ['images/pamulang-digital-preview.jpg'],
+            galleryAlt: ['Beranda Pamulang Digital dan katalog layanan publik'],
+            details: [
+                { title: 'Project overview', text: 'Prototipe portal informasi publik Kecamatan Pamulang, Tangerang Selatan.' },
+                { title: 'Technology', items: ['Vue 3', 'TypeScript', 'Vue Router', 'Tailwind CSS', 'Leaflet', 'Vite'] },
+                { title: 'Features', items: ['Public information portal', 'Service catalog', 'Search', 'Regional information', 'Public facilities map'] },
+                { title: 'Implementation focus', text: 'Mengelompokkan informasi wilayah dan layanan administratif agar pengunjung dapat menemukannya dari satu portal.' }
+            ],
+            actions: [
+                { label: 'Live demo', href: 'https://kecamatan-demo.vercel.app/', external: true },
+                { label: 'GitHub repository', href: 'https://github.com/chogusss/kecamatan_demo', external: true }
+            ],
+            note: 'Prototipe independen dengan data simulasi; bukan portal resmi pemerintah.'
+        },
+        perpustakaan: {
+            number: '07',
+            category: 'Library Information System',
+            title: 'Perpustakaan UNPAM',
+            gallery: ['images/perpustakaan-preview.jpg'],
+            galleryAlt: ['Halaman masuk Sistem Informasi Perpustakaan UNPAM'],
+            details: [
+                { title: 'Project overview', text: 'Studi kasus asesmen Analis Program dengan sistem katalog buku, data anggota, dan pengelolaan transaksi perpustakaan.' },
+                { title: 'Technology', items: ['PHP native', 'PDO MySQL', 'JavaScript', 'HTML', 'CSS'] },
+                { title: 'Features', items: ['Book CRUD', 'Member CRUD', 'Loan and return transactions', 'Login', 'User roles'] },
+                { title: 'Implementation focus', text: 'Model relasional tiga tabel untuk buku, anggota, dan transaksi, dengan autentikasi dan peran pengguna pada tabel anggota.' },
+                { title: 'Deployment', text: 'Vercel menyediakan demo antarmuka. Implementasi PHP dan MySQL dapat dijalankan sesuai petunjuk pada repository.' }
+            ],
+            actions: [
+                { label: 'Live demo', href: 'https://perpustakaan-3-tabel.vercel.app/', external: true },
+                { label: 'GitHub repository', href: 'https://github.com/chogusss/perpustakaan', external: true }
+            ],
+            note: 'Project studi kasus, bukan sistem resmi perpustakaan universitas.'
+        },
+        nutriscan: {
+            number: '08',
+            category: 'Nutrition Tracking Application',
+            title: 'NutriScan AI',
+            gallery: ['images/nutriscan-icon.png'],
+            galleryFit: 'contain',
+            galleryTheme: 'paper',
+            galleryAlt: ['Ikon aplikasi NutriScan AI yang tersedia di repository'],
+            details: [
+                { title: 'Project overview', text: 'Aplikasi web pencatatan makanan, jurnal nutrisi dan pemantauan hidrasi yang dikembangkan dengan Vue dan Supabase.' },
+                { title: 'Technology', items: ['Vue 3', 'Vite', 'Vue Router', 'Pinia', 'Supabase Auth', 'PostgreSQL', 'Vercel Serverless Functions', 'PWA'] },
+                { title: 'Features', items: ['Food scan', 'Nutrition diary', 'Water tracking', 'Reports', 'User authentication', 'Admin panel'] },
+                { title: 'Implementation focus', text: 'Pemisahan antarmuka Vue, autentikasi dan data Supabase, serta panggilan provider AI pada fungsi serverless.' },
+                { title: 'Deployment', text: 'URL Vercel terdaftar pada repository, tetapi saat diperiksa mengarahkan pengunjung ke login Vercel.' }
+            ],
+            actions: [
+                { label: 'GitHub repository', href: 'https://github.com/chogusss/nutriscan', external: true },
+                { label: 'Deployment (login required)', href: 'https://nutriscan-chogus.vercel.app/', external: true }
+            ],
+            note: 'Deployment tidak terbuka untuk pengunjung anonim. Galeri menampilkan ikon aplikasi asli, bukan screenshot yang direkayasa.'
         },
         weara: {
             number: '04',
@@ -1177,13 +1255,13 @@
                     title: 'Public repositories',
                     description: 'Lihat repository publik, eksperimen, dan project terbaru langsung pada profil GitHub.',
                     meta: ['GitHub profile'],
-                    href: 'https://github.com/AgusHidayahtulloh333'
+                    href: 'https://github.com/chogusss'
                 },
                 {
                     title: 'Project source availability',
                     description: 'Sebagian source code belum dipublikasikan. Portfolio ini tetap menampilkan bukti visual dan live project yang tersedia.',
                     meta: ['Public project overview'],
-                    href: 'https://github.com/AgusHidayahtulloh333?tab=repositories'
+                    href: 'https://github.com/chogusss?tab=repositories'
                 }
             ];
             items.forEach((item) => {
@@ -1245,7 +1323,7 @@
             }, 5000);
             try {
                 const response = await window.fetch(
-                    'https://api.github.com/users/AgusHidayahtulloh333/repos?sort=updated&per_page=8&type=owner',
+                    'https://api.github.com/users/chogusss/repos?sort=updated&per_page=8&type=owner',
                     {
                         headers: { Accept: 'application/vnd.github+json' },
                         signal: controller ? controller.signal : undefined
