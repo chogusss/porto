@@ -830,22 +830,30 @@
             number: '08',
             category: 'Nutrition Tracking Application',
             title: 'NutriScan AI',
-            gallery: ['images/nutriscan-icon.png'],
+            gallery: [
+                'images/screenshot-1797604369355.png',
+                'images/Screenshot_18-12-2026_213338_nutriscan-chogus.vercel.app.jpeg',
+                'images/Screenshot_18-12-2026_213437_nutriscan-alpha-green.vercel.app.jpeg',
+                'images/Screenshot_18-12-2026_213526_nutriscan-alpha-green.vercel.app.jpeg'
+            ],
             galleryFit: 'contain',
             galleryTheme: 'paper',
-            galleryAlt: ['Ikon aplikasi NutriScan AI yang tersedia di repository'],
+            galleryNatural: true,
+            galleryDimensions: [[1358,636],[1240,755],[1240,1857],[1240,1596]],
+            galleryCaptions: ['Landing page', 'Halaman login', 'Dashboard pengguna', 'Hasil analisis AI'],
+            galleryAlt: ['Landing page NutriScan AI dengan preview dashboard', 'Halaman login aplikasi NutriScan AI', 'Dashboard pengguna dengan ringkasan nutrisi dan hidrasi', 'Halaman hasil analisis makanan AI dengan estimasi nilai gizi dan koreksi porsi'],
             details: [
                 { title: 'Project overview', text: 'Aplikasi web pencatatan makanan, jurnal nutrisi dan pemantauan hidrasi yang dikembangkan dengan Vue dan Supabase.' },
                 { title: 'Technology', items: ['Vue 3', 'Vite', 'Vue Router', 'Pinia', 'Supabase Auth', 'PostgreSQL', 'Vercel Serverless Functions', 'PWA'] },
                 { title: 'Features', items: ['Food scan', 'Nutrition diary', 'Water tracking', 'Reports', 'User authentication', 'Admin panel'] },
                 { title: 'Implementation focus', text: 'Pemisahan antarmuka Vue, autentikasi dan data Supabase, serta panggilan provider AI pada fungsi serverless.' },
-                { title: 'Deployment', text: 'URL Vercel terdaftar pada repository, tetapi saat diperiksa mengarahkan pengunjung ke login Vercel.' }
+                { title: 'Deployment', text: 'Landing page NutriScan AI dapat diakses publik melalui Vercel. Dashboard, pencatatan, dan analisis makanan tersedia setelah pengguna masuk ke aplikasi.' }
             ],
             actions: [
                 { label: 'GitHub repository', href: 'https://github.com/chogusss/nutriscan', external: true },
-                { label: 'Deployment (login required)', href: 'https://nutriscan-chogus.vercel.app/', external: true }
+                { label: 'Live website', href: 'https://nutriscan-alpha-green.vercel.app/', external: true }
             ],
-            note: 'Deployment tidak terbuka untuk pengunjung anonim. Galeri menampilkan ikon aplikasi asli, bukan screenshot yang direkayasa.'
+            note: 'Galeri menampilkan screenshot asli dari landing page, login, dashboard, dan hasil analisis AI. Nilai nutrisi pada analisis merupakan estimasi aplikasi.'
         },
         weara: {
             number: '04',
@@ -974,7 +982,24 @@
                 image.alt = project.galleryAlt?.[index] || `${project.title} screenshot ${index + 1}`;
                 image.loading = index === 0 ? 'eager' : 'lazy';
                 image.decoding = 'async';
-                figure.appendChild(image);
+                const dimensions = project.galleryDimensions?.[index];
+                if (dimensions) {
+                    image.width = dimensions[0];
+                    image.height = dimensions[1];
+                }
+                if (project.galleryNatural) {
+                    figure.classList.add('case-gallery__item--natural');
+                    const fullSize = createElement('a', 'case-gallery__full');
+                    fullSize.href = source;
+                    fullSize.target = '_blank';
+                    fullSize.rel = 'noopener noreferrer';
+                    fullSize.setAttribute('aria-label', `Buka ${project.galleryCaptions?.[index] || image.alt} dalam ukuran penuh (tab baru)`);
+                    fullSize.appendChild(image);
+                    figure.appendChild(fullSize);
+                    if (project.galleryCaptions?.[index]) figure.appendChild(createElement('figcaption', 'case-gallery__caption', project.galleryCaptions[index] + ' | Buka ukuran penuh'));
+                } else {
+                    figure.appendChild(image);
+                }
                 gallery.appendChild(figure);
             });
 

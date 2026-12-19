@@ -50,7 +50,7 @@ Delapan proyek utama memperoleh ruang khusus:
 5. Arena Ceria: demo reservasi lapangan Vue 3 dengan jadwal, panel admin, dan visualisasi 3D interaktif.
 6. Pamulang Digital: prototipe portal informasi dan layanan publik berbasis Vue 3, TypeScript, Tailwind CSS, dan Leaflet.
 7. Perpustakaan UNPAM: aplikasi studi kasus CRUD buku, anggota, dan transaksi PHP/MySQL, dengan demo antarmuka di Vercel.
-8. NutriScan AI: aplikasi pencatatan nutrisi berbasis Vue 3 dan Supabase. Deployment memerlukan login Vercel; ikon aplikasi berasal dari repository.
+8. NutriScan AI: aplikasi pencatatan nutrisi berbasis Vue 3 dan Supabase. Landing page tersedia publik di https://nutriscan-alpha-green.vercel.app/. Galeri menampilkan empat screenshot asli (landing page, login, dashboard, dan hasil analisis AI) yang dapat dibuka dalam ukuran penuh.
 
 Setiap proyek menampilkan kontribusi atau fokus teknis yang relevan. Tautan live hanya ditampilkan jika memang tersedia. Tombol case study membuka dialog berisi detail proyek dan media terkait.
 
